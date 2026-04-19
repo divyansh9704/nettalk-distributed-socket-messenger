@@ -1,0 +1,16 @@
+{
+  "name": "nettalk-server",
+  "version": "1.0.0",
+  "description": "NetTalk — Node.js WebSocket + TCP Bridge Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.4",
+    "chalk": "^4.1.2",
+    "cors": "^2.8.5"
+  }
+}
