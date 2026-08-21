@@ -1,0 +1,32 @@
+version: '3.8'
+
+services:
+  broker:
+    build:
+      context: ./broker
+      dockerfile: Dockerfile
+    ports:
+      - "9000:9000"
+    restart: always
+
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    environment:
+      - BROKER_HOST=broker
+    ports:
+      - "3001:3001"
+    depends_on:
+      - broker
+    restart: always
+
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - server
+    restart: always

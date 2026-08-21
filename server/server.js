@@ -22,7 +22,7 @@ const chalk = require('chalk');
 
 // ─── Configuration ─────────────────────────────────────────
 const HTTP_PORT = 3001;
-const BROKER_HOST = '127.0.0.1';
+const BROKER_HOST = process.env.BROKER_HOST || '127.0.0.1';
 const BROKER_PORT = 9000;
 const RECONNECT_INTERVAL = 5000;
 const MAX_HISTORY = 50;
