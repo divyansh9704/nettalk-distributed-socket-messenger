@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=timeAuto&height=200&section=header&text=Nettalk%20Distributed%20Socket%20Messenger&fontSize=35&animation=fadeIn&fontAlignY=40" width="100%" />
+</div>
+
 # 🔗 NetTalk — Distributed Socket Messenger
 
 A real-time chat application demonstrating **two distinct socket layers** working simultaneously: **WebSocket (RFC 6455)** for client-server communication and **Raw TCP (RFC 793)** for backend-to-backend distributed messaging.
